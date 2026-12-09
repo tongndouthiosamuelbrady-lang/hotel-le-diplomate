@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#14231f">
+<meta name="description" content="Hôtel Le Diplomate à Bastos, Yaoundé. Découvrez nos chambres, notre restaurant et contactez-nous pour votre réservation.">
+<title>Hôtel Le Diplomate | Bastos, Yaoundé</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17231f;--green:#203c32;--green2:#2e5143;--gold:#c6a66b;--cream:#f7f5ef;--muted:#68736c;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream)}a{color:inherit;text-decoration:none}button{font:inherit}
+.topbar{background:#14231f;color:#e8e3d7;padding:9px 6%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;letter-spacing:.04em}
+.topbar span{display:flex;align-items:center;gap:8px}.nav{height:82px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 24px #14231f0a}
+.brand{display:flex;align-items:center;gap:12px}.brandmark{width:43px;height:43px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-family:'Playfair Display';font-size:23px;border-radius:50%}.brand strong{display:block;font-family:'Playfair Display';font-size:19px;letter-spacing:.02em}.brand small{font-size:9px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;color:#49554e}.navlinks a:hover{color:#a17c3e}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--green);color:white;padding:14px 21px;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;transition:.2s;border:1px solid var(--green)}.navcta:hover,.btn:hover{background:var(--gold);border-color:var(--gold);color:#17231f}.menu{display:none;background:none;border:0;font-size:25px}
+.hero{min-height:660px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(13,27,23,.86),rgba(13,27,23,.50) 52%,rgba(13,27,23,.12)),url('https://a.otcdn.com/imglib/hotelphotos/3/8/471/hotel-le-diplomate-yaunde-20231214021903118000.jpg') center/cover}
+.hero-inner{padding:100px 8%;max-width:800px}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:35px;height:1px;background:var(--gold)}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(46px,6.5vw,82px);line-height:1.03;margin:22px 0}.hero p{max-width:540px;color:#e4e8e3;font-size:16px;line-height:1.8;margin-bottom:32px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn.gold{background:var(--gold);border-color:var(--gold);color:#18231f}.btn.ghost{background:transparent;border-color:#ffffff80;color:white}.btn.ghost:hover{background:white;color:var(--ink)}
+.hero-note{position:absolute;right:6%;bottom:35px;border-left:1px solid var(--gold);padding:5px 0 5px 18px;color:#fff;font-size:12px;line-height:1.7}
+.intro-strip{background:#fff;display:grid;grid-template-columns:repeat(3,1fr);padding:30px 8%;gap:20px;border-bottom:1px solid #e9e5dc}.intro-item{display:flex;gap:14px;align-items:center;justify-content:center}.intro-item b{font-family:'Playfair Display';font-size:19px;font-weight:500}.intro-item small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.ico{color:var(--gold);font-size:23px}
+section{padding:100px 8%}.section-head{max-width:650px;margin-bottom:48px}.section-head h2{font-size:clamp(34px,4vw,52px);line-height:1.1;margin:16px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;background:var(--cream)}.about-photo{position:relative}.about-photo img{width:100%;height:490px;object-fit:cover;display:block}.photo-tag{position:absolute;bottom:-20px;right:-20px;background:var(--green);color:#fff;padding:22px 26px;font-family:'Playfair Display';font-size:21px}.about-copy h2{font-size:48px;line-height:1.1;margin:17px 0}.about-copy p{font-size:14px;color:var(--muted);line-height:1.9}.about-points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.point{border-top:1px solid #d8d3c7;padding-top:13px;font-size:12px;font-weight:700}.point small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.rooms{background:#fff}.gallery{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:230px 230px;gap:14px}.gallery figure{margin:0;position:relative;overflow:hidden;background:#ddd}.gallery figure:first-child{grid-row:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gallery figure:hover img{transform:scale(1.05)}.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:28px 18px 16px;background:linear-gradient(transparent,#0009);color:white;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.services{background:var(--green);color:#fff}.services .section-head p{color:#c4d0c8}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ffffff26;border:1px solid #ffffff26}.service{padding:30px 23px;background:var(--green);min-height:180px}.service .ico{font-size:27px}.service h3{font-size:21px;margin:18px 0 8px}.service p{font-size:12px;color:#c4d0c8;line-height:1.7;margin:0}
+.location{display:grid;grid-template-columns:.9fr 1.1fr;gap:7%;align-items:center}.location h2{font-size:48px;margin:16px 0}.location p{font-size:14px;color:var(--muted);line-height:1.8}.address-card{margin:25px 0;padding:20px;border-left:2px solid var(--gold);background:#fff}.address-card strong{display:block;margin-bottom:7px}.address-card span{font-size:13px;color:var(--muted);line-height:1.7}.mapframe{width:100%;height:390px;border:0;filter:grayscale(18%)}
+.contact{background:#eae7de;text-align:center}.contact .section-head{margin:0 auto 30px}.contact h2{font-size:clamp(36px,4vw,52px)}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.contact-note{font-size:11px;color:var(--muted);margin-top:20px}
+footer{background:#14231f;color:#d9dfda;padding:55px 8% 25px}.footer-main{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap;padding-bottom:35px}.footer-brand{max-width:340px}.footer-brand p{font-size:12px;color:#aebbb2;line-height:1.8}.footer-col b{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}.footer-col p,.footer-col a{display:block;font-size:12px;color:#c0c9c2;line-height:2}.copyright{border-top:1px solid #ffffff20;padding-top:20px;font-size:10px;color:#8e9c92;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.wa-float{position:fixed;right:24px;bottom:24px;z-index:20;width:60px;height:60px;border-radius:50%;background:#20bd65;color:white;display:grid;place-items:center;box-shadow:0 8px 25px #0003;transition:.2s}.wa-float:hover{transform:translateY(-4px)}.wa-float svg{width:29px;height:29px;fill:currentColor}
+@media(max-width:900px){.navlinks{gap:15px}.about{gap:5%}.service-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-rows:190px 190px}}
+@media(max-width:680px){.topbar{justify-content:center}.nav{height:70px}.menu{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:20px 6%;flex-direction:column;align-items:flex-start;box-shadow:0 10px 20px #0001}.navlinks.open{display:flex}.navcta{display:none}.hero{min-height:620px}.hero-inner{padding:80px 7%}.hero-note{display:none}.intro-strip{grid-template-columns:1fr;padding:25px 7%;gap:18px}.intro-item{justify-content:flex-start}.about,.location{grid-template-columns:1fr}.about-photo img{height:350px}.photo-tag{right:0}.about-copy{padding-top:25px}.about-points{gap:12px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 160px 160px}.gallery figure:first-child{grid-row:span 2}.gallery figure:last-child{grid-column:span 2}.service-grid{grid-template-columns:1fr 1fr}.service{padding:22px 15px;min-height:165px}section{padding:72px 7%}.location{gap:30px}.mapframe{height:320px}.copyright{flex-direction:column}.wa-float{right:16px;bottom:16px;width:55px;height:55px}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span>✦ &nbsp; Bastos, Yaoundé — Cameroun</span>
+  <span>Réception annoncée 24h/24 &nbsp; · &nbsp; FR / EN</span>
+</div>
+<header class="nav">
+  <a class="brand" href="#accueil" aria-label="Hôtel Le Diplomate, accueil">
+    <span class="brandmark">D</span><span><strong>Hôtel Le Diplomate</strong><small>Bastos · Yaoundé</small></span>
+  </a>
+  <button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+  <nav class="navlinks">
+    <a href="#hotel">L'hôtel</a><a href="#chambres">Galerie</a><a href="#services">Services</a><a href="#localisation">Localisation</a>
+  </nav>
+  <a class="navcta" href="https://wa.me/237695551662?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20une%20r%C3%A9servation%20%C3%A0%20l%E2%80%99H%C3%B4tel%20Le%20Diplomate.">Réserver sur WhatsApp ↗</a>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-inner">
+    <div class="eyebrow">Votre adresse à Bastos</div>
+    <h1>Le confort<br>au cœur de Yaoundé.</h1>
+    <p>Bienvenue à l’Hôtel Le Diplomate. Découvrez une adresse accueillante dans le quartier de Bastos, à proximité de l’Institut Goethe, pour vos séjours et déplacements à Yaoundé.</p>
+    <div class="hero-actions">
+      <a class="btn gold" href="https://wa.me/237695551662?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20chambre%20%C3%A0%20l%E2%80%99H%C3%B4tel%20Le%20Diplomate.">✆ &nbsp; Demander une réservation</a>
+      <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=VGW4%2B8PW%2C%20Yaound%C3%A9%2C%20Cameroon" target="_blank" rel="noopener">⌖ &nbsp; Voir l'itinéraire</a>
+    </div>
+  </div>
+  <div class="hero-note">HÔTEL LE DIPLOMATE<br>BASTOS · YAOUNDÉ</div>
+</section>
+
+<div class="intro-strip">
+  <div class="intro-item"><span class="ico">⌂</span><div><b>42 chambres annoncées</b><small>Un choix d'hébergement à Bastos</small></div></div>
+  <div class="intro-item"><span class="ico">◷</span><div><b>Accueil 24h/24</b><small>Information publiée dans les annuaires</small></div></div>
+  <div class="intro-item"><span class="ico">⌖</span><div><b>Au quartier Bastos</b><small>En face de l'Institut Goethe</small></div></div>
+</div>
+
+<section class="about" id="hotel">
+  <div class="about-photo">
+    <img src="https://images.trvl-media.com/lodging/16000000/15620000/15610900/15610862/3a1d00de.jpg?impolicy=resizecrop&ra=fill&rh=900&rw=900" alt="Réception de l'Hôtel Le Diplomate" loading="lazy">
+    <div class="photo-tag">Bienvenue<br>au Diplomate</div>
+  </div>
+  <div class="about-copy">
+    <div class="eyebrow">L'établissement</div>
+    <h2>Une adresse accueillante dans le quartier de Bastos.</h2>
+    <p>Situé au cœur de Bastos, en face de l’Institut Goethe et de l’École publique de Bastos, l’Hôtel Le Diplomate vous accueille dans un cadre dédié à l’hébergement, à la restauration et à la détente.</p>
+    <p>Que votre passage à Yaoundé soit professionnel ou personnel, contactez directement l’établissement pour connaître les chambres disponibles, les tarifs et les services proposés pendant votre séjour.</p>
+    <div class="about-points">
+      <div class="point">HÉBERGEMENT<small>Chambres climatisées annoncées</small></div>
+      <div class="point">RESTAURATION<small>Restaurant et bar sur place</small></div>
+      <div class="point">LOCALISATION<small>Quartier Bastos, Yaoundé</small></div>
+      <div class="point">CONTACT DIRECT<small>Demandes par téléphone / WhatsApp</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="chambres">
+  <div class="section-head">
+    <div class="eyebrow">Aperçu en images</div>
+    <h2>Découvrez les espaces du Diplomate.</h2>
+    <p>Un aperçu photographique de l'établissement. Pour obtenir des photos récentes, les catégories de chambres et leurs disponibilités, contactez directement la réception.</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="https://a.otcdn.com/imglib/hotelphotos/3/8/471/hotel-le-diplomate-yaunde-20231214021903118000.jpg" alt="Façade de l'Hôtel Le Diplomate à Yaoundé" loading="lazy"><figcaption>La façade de l'hôtel</figcaption></figure>
+    <figure><img src="https://images.trvl-media.com/lodging/16000000/15620000/15610900/15610862/d95964b4.jpg?impolicy=resizecrop&ra=fill&rh=700&rw=900" alt="Chambre de l'Hôtel Le Diplomate" loading="lazy"><figcaption>Une chambre</figcaption></figure>
+    <figure><img src="https://images.trvl-media.com/lodging/16000000/15620000/15610900/15610862/aa39064b.jpg?impolicy=resizecrop&ra=fill&rh=700&rw=900" alt="Espace restauration de l'hôtel" loading="lazy"><figcaption>Espace restauration</figcaption></figure>
+    <figure><img src="https://aw-d.tripcdn.com/images/0223v12000l0nqc3h91C7.jpg" alt="Espace salon d'une chambre" loading="lazy"><figcaption>Espace salon</figcaption></figure>
+    <figure><img src="https://images.trvl-media.com/lodging/16000000/15620000/15610900/15610862/3a1d00de.jpg?impolicy=resizecrop&ra=fill&rh=700&rw=900" alt="Comptoir d'accueil" loading="lazy"><figcaption>La réception</figcaption></figure>
+  </div>
+  <p style="font-size:10px;color:#81877f;margin-top:15px">Photographies issues de galeries publiques de plateformes hôtelières ; leur actualité et les droits de réutilisation doivent être confirmés avant mise en ligne commerciale.</p>
+</section>
+
+<section class="services" id="services">
+  <div class="section-head">
+    <div class="eyebrow">À votre disposition</div>
+    <h2>Les services de l'établissement.</h2>
+    <p>Les prestations ci-dessous sont mentionnées dans les fiches publiques de l'hôtel. Contactez la réception pour confirmer les modalités et leur disponibilité au moment de votre séjour.</p>
+  </div>
+  <div class="service-grid">
+    <article class="service"><div class="ico">▣</div><h3>Hébergement</h3><p>Chambres climatisées et différentes catégories d'hébergement annoncées.</p></article>
+    <article class="service"><div class="ico">♨</div><h3>Restaurant</h3><p>Un espace de restauration est référencé au sein de l'établissement.</p></article>
+    <article class="service"><div class="ico">◉</div><h3>Bar</h3><p>Un bar est également mentionné parmi les prestations proposées.</p></article>
+    <article class="service"><div class="ico">▤</div><h3>Parking</h3><p>Un stationnement sur place est indiqué dans les fiches hôtelières.</p></article>
+  </div>
+</section>
+
+<section class="location" id="localisation">
+  <div>
+    <div class="eyebrow">Nous trouver</div>
+    <h2>Au cœur de Bastos.</h2>
+    <p>L’Hôtel Le Diplomate se trouve en face de l’École publique de Bastos et de l’Institut Goethe, à Yaoundé.</p>
+    <div class="address-card"><strong>Hôtel Le Diplomate</strong><span>VGW4+8PW, en face de l'École publique de Bastos / Institut Goethe<br>Quartier Bastos, Yaoundé, Cameroun<br>BP 4764 Yaoundé</span></div>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=VGW4%2B8PW%2C%20Yaound%C3%A9%2C%20Cameroon" target="_blank" rel="noopener">⌖ &nbsp; Obtenir l'itinéraire Google Maps</a>
+  </div>
+  <div>
+    <iframe class="mapframe" title="Carte de localisation de l'Hôtel Le Diplomate à Bastos, Yaoundé" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=VGW4%2B8PW%2C%20Yaound%C3%A9%2C%20Cameroon&output=embed"></iframe>
+  </div>
+</section>
+
+<section class="contact" id="reservation">
+  <div class="section-head">
+    <div class="eyebrow" style="justify-content:center">Préparez votre séjour</div>
+    <h2>Une réservation ou une question ?</h2>
+    <p>Écrivez à l’établissement pour demander les disponibilités, les tarifs et les informations pratiques. L’équipe pourra vous orienter selon vos dates et vos besoins.</p>
+  </div>
+  <div class="contact-actions">
+    <a class="btn gold" href="https://wa.me/237695551662?text=Bonjour%2C%20je%20souhaite%20obtenir%20des%20informations%20sur%20une%20r%C3%A9servation%20%C3%A0%20l%E2%80%99H%C3%B4tel%20Le%20Diplomate.">✆ &nbsp; Contacter sur WhatsApp</a>
+    <a class="btn" href="tel:+237695551662">☎ &nbsp; Appeler l'hôtel</a>
+  </div>
+  <div class="contact-note">Téléphone affiché : +237 6 95 55 16 62 · Coordonnée issue d'une fiche publique, à confirmer auprès de l'établissement avant publication définitive.</div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <a class="brand" href="#accueil" style="color:white"><span class="brandmark">D</span><span><strong style="color:white">Hôtel Le Diplomate</strong><small style="color:#aebbb2">Bastos · Yaoundé</small></span></a>
+      <p>Une adresse d'hébergement, de restauration et de détente dans le quartier de Bastos à Yaoundé.</p>
+    </div>
+    <div class="footer-col"><b>Navigation</b><a href="#hotel">L'hôtel</a><a href="#chambres">Galerie</a><a href="#services">Services</a><a href="#localisation">Localisation</a></div>
+    <div class="footer-col"><b>Contact</b><a href="tel:+237695551662">+237 6 95 55 16 62</a><a href="https://wa.me/237695551662">WhatsApp réservation</a><p>Bastos, Yaoundé<br>Cameroun</p></div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> Hôtel Le Diplomate. Tous droits réservés.</span><span>Yaoundé · Cameroun</span></div>
+</footer>
+<a class="wa-float" href="https://wa.me/237695551662?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20site%20web%20pour%20une%20r%C3%A9servation." target="_blank" rel="noopener" aria-label="Réserver sur WhatsApp">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 .8A15.1 15.1 0 0 0 3.1 23.7L1 31l7.5-2A15.2 15.2 0 1 0 16 .8zm0 27.6c-2.3 0-4.5-.6-6.4-1.8l-.5-.3-4.4 1.2 1.2-4.3-.3-.5A12.4 12.4 0 1 1 16 28.4zm6.8-9.3c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.7.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.8c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.7.9.3 1.7.2 2.3.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5z"/></svg>
+</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body>
+</html>
